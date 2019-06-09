@@ -1,0 +1,6 @@
+[[깃허브|https://github.com/2DU/opennamu-skin-neo_yousoro]]
+== 개요 ==
+현재의 공식 스킨이다.
+
+== 왜 만들었는가? ==
+심플하며 단순하고 yousoro 스킨의 계통을 이어가는 스킨이 필요해서 만들었다.
