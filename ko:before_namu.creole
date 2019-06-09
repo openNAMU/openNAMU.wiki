@@ -1,0 +1,5 @@
+ * [[공식 스킨]]
+
+[[깃허브|https://github.com/2DU/opennamu-skin-before_namu]]
+== 개요 ==
+현재 나무위키 레이아웃 이전의 레이아웃을 복구해서 오픈나무로 이식한 스킨이다.
