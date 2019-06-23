@@ -1,0 +1,1 @@
+![openNAMU logo](https://raw.githubusercontent.com/2du/openNAMU/master/.github/logo.png)
