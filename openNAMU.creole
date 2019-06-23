@@ -1,0 +1,8 @@
+== Intro ==
+It's a Python Wiki engine that supports NamuMark.
+
+== Why did you make it? ==
+It's a simple mind-set.
+
+== Warring ==
+Don't use it for production. Bugs often appear.
