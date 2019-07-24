@@ -19,7 +19,7 @@ git clone -b stable https://github.com/2du/opennamu.git
 
 일단 이렇게 치고 
 {{{
-yum install -y https://centos7.iuscommunity.org/ius-release
+yum install -y https://centos7.iuscommunity.org/ius-release.rpm
 }}} 
 
 그 다음에 이것들을 친다. 
