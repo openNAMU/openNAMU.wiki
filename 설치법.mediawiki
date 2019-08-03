@@ -56,7 +56,7 @@
 
 ===  리버스 프록시 ===
 [https://akal.co.kr/?p=1173 참조]
-<code>
+<pre>
 location / {
     proxy_redirect off;
 
@@ -68,22 +68,22 @@ location / {
 
     proxy_pass http://본인의_아이피
 }
-</code>
+</pre>
 
 === git clone 명령어  ===
-<code>
+<pre>
 git clone -b stable https://github.com/2du/opennamu.git
 git clone -b master https://github.com/2du/opennamu.git
-</code>
+</pre>
 * stable이 노말 master이 베타이다
 
 ==== 업데이트 (수동 | Git 사용) ====
-<code>
+<pre>
 git remote rm origin
 git remote add origin https://github.com/2du/opennamu.git
 git fetch origin 브랜치_이름
 git reset --hard origin/브랜치_이름
-</code>
+</pre>
 * 귀찮으면 그냥 관리자 메뉴에 있는 업데이트 기능을 쓰자 (설정에서 master | stable 설정이 가능하다)
 
 ===== 주의 =====
