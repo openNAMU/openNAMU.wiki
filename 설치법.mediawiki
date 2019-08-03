@@ -13,6 +13,7 @@
 * <code>python app.py</code>를 친다
 * 참 쉽죠
 === 리눅스 ===
+ * 안드로이드를 제외한 모든 리눅스 과정은 root라는 전제하에 적혀 있다. 그러므로 root가 아니면 모든 명령어에 sudo를 붙여주자.
 ==== 안드로이드 (PyDroid 3) ====
 * 플레이스토어에서 PyDroid 3을 받아서 설치한다.
 * 앱을 킨다.
@@ -24,12 +25,12 @@
 * 이 글은 16.04 이상을 기준으로 적혀 있음
 ----
 * 터미널을 킨다
-* <code>sudo apt-get install git</code>을 친다
-* <code>sudo git clone -b stable https://github.com/2du/opennamu.git</code>을 친다.
-* <code>sudo cd opennamu</code>를 친다
-* <code>sudo apt-get install python3-pip</code>를 친다
-* <code>sudo pip3 install --upgrade pip</code>을 친다
-* <code>sudo python3 app.py</code>을 친다
+* <code>apt-get install git</code>을 친다
+* <code>git clone -b stable https://github.com/2du/opennamu.git</code>을 친다.
+* <code>cd opennamu</code>를 친다
+* <code>apt-get install python3-pip</code>를 친다
+* <code>pip3 install --upgrade pip</code>을 친다
+* <code>python3 app.py</code>을 친다
 * 참 쉽죠
 
 ==== 오픈수세 ====
