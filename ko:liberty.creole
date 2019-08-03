@@ -1,5 +1,0 @@
- * [[공식 스킨]]
-
-[[깃허브|https://github.com/2DU/opennamu-skin-liberty]]
-== 개요 ==
-[[리브레 위키|https://liberwiki.net/]]의 스킨의 포팅 버전이다.
