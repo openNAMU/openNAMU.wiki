@@ -1,6 +1,6 @@
  * [[공식 스킨]]
 
-[[깃허브|https://github.com/2DU/opennamu-skin-neo_yousoro]]
+[https://github.com/2DU/opennamu-skin-neo_yousoro 깃허브]
 == 개요 ==
 현재의 공식 스킨이다.
 
