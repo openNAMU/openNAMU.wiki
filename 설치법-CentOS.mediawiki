@@ -65,7 +65,7 @@ pip3 install --upgrade pip
 그 다음에 이렇게 친다
 
 <pre>
-python3.6 app.py
+python3.6 app.py &
 </pre>
 
 설치과정에 따라 설치하고 자신의_아이피:3000으로 접속해서 접속되는지 확인한다. 안 되면 아래 확인 
