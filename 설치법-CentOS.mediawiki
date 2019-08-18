@@ -106,3 +106,22 @@ firewall-cmd --reload
 }}} 
 
 그냥 ip나 연결한 도메인으로 접속되는지 확인하자.
+
+== 업데이트 ==
+git 2.x여야 내장 업데이트 기능이 제대로 동작한다.
+
+일단 아래처럼 친다.
+<pre>
+rpm -Uvh http://opensource.wandisco.com/centos/7/git/x86_64/wandisco-git-release-7-2.noarch.rpm
+</pre>
+
+그 다음에 git을 설치한다.
+
+<pre>
+yum install git
+</pre>
+
+버전을 확인한다.
+<pre>
+git --version
+</pre>
