@@ -36,6 +36,11 @@ yum install -y python36u-libs
 yum install -y python36u python36u-libs python36u-devel python36u-pip
 </pre> 
 
+다음으로 wget을 설치한다.
+<pre>
+yum install wget
+</pre>
+
 그 다음에 이렇게 친다 
 <pre>
 wget https://bootstrap.pypa.io/get-pip.py
