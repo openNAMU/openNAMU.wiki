@@ -1,6 +1,9 @@
-== List ==
+== User ==
 * [[openNAMU]]
 * [[Install]]
 * [[Official skin]]
 * [[Setting]]
 * [[Function]]
+
+== Dev ==
+* [[API]]
