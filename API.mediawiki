@@ -8,4 +8,5 @@
 * [[ko:api/raw/*]]
 * [[ko:api/version]]
 * [[ko:api/skin_info/*^]]
+* [[ko:api/user_info/*]]
 * [[ko:api/topic/*/sub/*]]
