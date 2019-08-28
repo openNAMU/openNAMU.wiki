@@ -3,3 +3,6 @@
 
 == ko-KR ==
 * [[메인 페이지]]
+
+== Other ==
+* [[Recently edits|https://github.com/2du/openNAMU/wiki/_history]]
