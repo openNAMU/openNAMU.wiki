@@ -61,16 +61,21 @@
 ===  리버스 프록시 ===
 [https://akal.co.kr/?p=1173 참조]
 <pre>
-location / {
-    proxy_redirect off;
+server {
+        listen       80;
+        server_name  도메인;
 
-    proxy_pass_header Server;
+        location / {
+            proxy_redirect off;
 
-    proxy_set_header Host $http_host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Scheme $scheme;
+            proxy_pass_header Server;
 
-    proxy_pass http://본인의_아이피
+            proxy_set_header Host $http_host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Scheme $scheme;
+
+            proxy_pass http://localhost:3000;
+        }
 }
 </pre>
 
