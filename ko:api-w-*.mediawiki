@@ -1,4 +1,4 @@
- * [[ko:API]]
+* [[ko:API]]
 <code>/api/w/{{문서명}}</code>
 == 개요 ==
 기본적인 API 입니다. 
