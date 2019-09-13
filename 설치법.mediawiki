@@ -62,7 +62,7 @@
 [https://akal.co.kr/?p=1173 참조]
 <pre>
 server {
-        listen       80;
+        listen  80;
         server_name  도메인;
 
         location / {
