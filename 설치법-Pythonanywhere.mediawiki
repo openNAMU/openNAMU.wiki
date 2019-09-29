@@ -16,10 +16,10 @@
 * Python 3.7을 고릅니다.
 * Next를 누릅니다.
 * 그러면 이제 뭔가 뜨는데 거기서 Code라고 적힌 부분을 찾습니다.
-* <code>Source code</code>라고 된 부분 옆에 <code>mysite</code>라고 된 부분을 opennamu<ref>혹은 자기가 지정한 오픈나무 폴더 이름</ref>로 바꿉니다.
+* <code>Source code</code>라고 된 부분 옆에 <code>mysite</code>라고 된 부분을 opennamu(or 오픈나무 폴더 이름)로 바꿉니다.
 * 그 아래 <code>Working directory</code>도 같은 폴더 이름으로 해줍시다.
 * 그리고 그 아래에 <code>WSGI configuration file</code> 옆에 누르고 싶게 생긴 파란 링크를 누릅시다.
-* 그러면 이제 뭐라뭐라 개소리가 적혀 있는데 다 무시하고 <code>mysite</code>라고 된 부분을 opennamu<ref>혹은 자기가 지정한 오픈나무 폴더 이름</ref>로 바꿉니다.
+* 그러면 이제 뭐라뭐라 개소리가 적혀 있는데 다 무시하고 <code>mysite</code>라고 된 부분을 opennamu(or 오픈나무 폴더 이름)로 바꿉니다.
 * 그리고 상단 오른쪽에 Save를 누릅니다.
 * 다시 대시보드로 나가서 <code>Web apps</code> 밑에 파란 링크 눌러 줍시다.
 * 그리고 맨 위에 정말 누르고 싶게 생긴 Reload를 누릅시다.
