@@ -5,4 +5,4 @@
 * [[메인 페이지]]
 
 == Other ==
-* [[Recently edits (최근 편집)|https://github.com/2du/openNAMU/wiki/_history]]
+* [[최근 편집 (Recently edits)|https://github.com/2du/openNAMU/wiki/_history]]
