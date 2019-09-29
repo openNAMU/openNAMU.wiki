@@ -51,7 +51,7 @@
 * [[설치법/CentOS]]
 
 ==== Pythonanywhere ====
- * [[설치법/Pythonanywhere]]
+* [[설치법/Pythonanywhere]]
 
 == 기타 ==
 === 인덱싱 ===
